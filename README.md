@@ -29,6 +29,6 @@ npm run dev
 npm run build
 ```
 
-## Deploy
+## Demo
 
-This project is ready for a Vercel deployment directly from GitHub.
+https://odds-bet-calculator.vercel.app/
